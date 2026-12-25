@@ -99,6 +99,11 @@ body {
 .teams-container,
 .teams-grid-scroll-content,
 .layout-window-frame__body,
+.conversation-shell,
+.conversation-shell__header,
+.conversation-shell__body,
+.conversation-shell__footer,
+.conversation-messages,
 main.wb-home-route,
 main {
   background-color: transparent !important;
