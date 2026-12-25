@@ -1,0 +1,33 @@
+{
+  "id": "s02-gift-from-stars-light",
+  "label": "二代 · 来自星星的礼物",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBF5EA",
+    "foreground": "#3B2318",
+    "primary": "#B83542",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#9C2F3E",
+    "sidebar": "#F5E4DA",
+    "card": "#FFFBF4EB",
+    "homeGlow": "#EBB0A888",
+    "border": "#D9B4A678",
+    "cardBorder": "#DFBFB299",
+    "link": "#A83344",
+    "success": "#2E7349",
+    "warning": "#9E5E08",
+    "error": "#C22739"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s02-gift-from-stars.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s02-gift-from-stars.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

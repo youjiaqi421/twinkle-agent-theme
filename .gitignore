@@ -1,0 +1,8 @@
+.DS_Store
+Thumbs.db
+*.swp
+# Local user album (never push private/copyrighted images to public repo)
+my-wallpapers/
+assets/custom/
+themes/custom-*.json
+codex/custom-codex-app-themes.txt

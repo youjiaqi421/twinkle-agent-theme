@@ -1,0 +1,23 @@
+# Twinkle Star Light — Ghostty Theme
+background = #FFF1E6
+foreground = #3B2118
+cursor-color = #C83546
+cursor-text = #FFFBF5
+selection-background = #F7C9D4
+selection-foreground = #3B2118
+palette = 0=#3B2118
+palette = 1=#C22739
+palette = 2=#2B7342
+palette = 3=#965406
+palette = 4=#3D5FA8
+palette = 5=#B82E58
+palette = 6=#2E6E6B
+palette = 7=#826157
+palette = 8=#78584E
+palette = 9=#D93848
+palette = 10=#337347
+palette = 11=#B35412
+palette = 12=#5B7FB8
+palette = 13=#A82848
+palette = 14=#3A807C
+palette = 15=#FFF7F0

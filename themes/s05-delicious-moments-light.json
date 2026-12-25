@@ -1,0 +1,33 @@
+{
+  "id": "s05-delicious-moments-light",
+  "label": "五代 · 美味时刻",
+  "mode": "light",
+  "seeds": {
+    "background": "#FFF5EA",
+    "foreground": "#3F251A",
+    "primary": "#C34639",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#A63A50",
+    "sidebar": "#FCE6DB",
+    "card": "#FFFBF5EB",
+    "homeGlow": "#F5B8A888",
+    "border": "#DFB8A878",
+    "cardBorder": "#E6C4B699",
+    "link": "#B3423A",
+    "success": "#2F7A47",
+    "warning": "#9E5C06",
+    "error": "#C22739"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s05-delicious-moments.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s05-delicious-moments.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

@@ -1,0 +1,23 @@
+# Princess Rich Dark — Ghostty Theme
+background = #261B26
+foreground = #FDF0F5
+cursor-color = #FBD872
+cursor-text = #291914
+selection-background = #4D323E
+selection-foreground = #FDF0F5
+palette = 0=#1D141E
+palette = 1=#FF8FA8
+palette = 2=#A8DE99
+palette = 3=#FBD872
+palette = 4=#A8D4FF
+palette = 5=#E5B3FF
+palette = 6=#94DCE0
+palette = 7=#FDF0F5
+palette = 8=#6B5269
+palette = 9=#FFB0C4
+palette = 10=#BCE8B0
+palette = 11=#FFE28F
+palette = 12=#C2E2FF
+palette = 13=#F0CAFF
+palette = 14=#B0EAEF
+palette = 15=#FFF9FC

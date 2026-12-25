@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>星星人横幅一键自定义工具 · Twinkle Star Banner Customizer</title>
+  <style>
+    :root {
+      --bg: #FDECF1;
+      --card: #FFF8FA;
+      --ink: #432833;
+      --primary: #B84A7A;
+      --border: #E5B7C8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 28px 16px;
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      display: flex;
+      justify-content: center;
+    }
+    .wrap {
+      width: 100%;
+      max-width: 960px;
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      padding: 24px;
+      box-shadow: 0 12px 32px rgba(184, 74, 122, 0.12);
+    }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .sub { margin: 0 0 18px; font-size: 14px; opacity: 0.78; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    input[type="text"] {
+      flex: 1;
+      min-width: 220px;
+      padding: 10px 14px;
+      font-size: 16px;
+      border: 2px solid var(--border);
+      border-radius: 12px;
+      background: #FFFDFC;
+      color: var(--ink);
+      outline: none;
+    }
+    input[type="text"]:focus { border-color: var(--primary); }
+    button, .file-btn {
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: #FFFDFC;
+      color: var(--ink);
+      cursor: pointer;
+      transition: transform 0.12s, background 0.15s;
+    }
+    button:hover, .file-btn:hover { background: #FCE2EC; transform: translateY(-1px); }
+    .primary-btn {
+      background: var(--primary);
+      color: #FFFDFC;
+      border-color: var(--primary);
+    }
+    .primary-btn:hover { background: #9E3B67; }
+    .presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+    .slider-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 13px;
+    }
+    canvas {
+      width: 100%;
+      height: auto;
+      border-radius: 16px;
+      border: 1.5px solid var(--border);
+      display: block;
+      background: #FDFBF2;
+    }
+    .tip {
+      margin-top: 12px;
+      font-size: 13px;
+      opacity: 0.8;
+      line-height: 1.6;
+    }
+    code {
+      background: #F8DCE6;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>✨ 星星人横幅一键自定义工具</h1>
+    <p class="sub">输入任意称呼或祝福语，自动生成马卡龙五彩手绘描边风壁纸，下载替换 <code>assets/princess-rich.jpg</code> 即可生效。</p>
+
+    <div class="controls">
+      <input id="textInput" type="text" value="小宝请发财" maxlength="10" placeholder="输入横幅文字，如：小宝请发财" />
+      <label class="file-btn">
+        📂 选择底图
+        <input id="fileInput" type="file" accept="image/*" hidden />
+      </label>
+      <button id="downloadBtn" class="primary-btn">⬇️ 下载壁纸 (princess-rich.jpg)</button>
+    </div>
+
+    <div class="presets">
+      <span>快捷预设：</span>
+      <button type="button" data-text="小宝请发财">小宝请发财</button>
+      <button type="button" data-text="宝宝请发财">宝宝请发财</button>
+      <button type="button" data-text="大宝请发财">大宝请发财</button>
+      <button type="button" data-text="公主请发财">公主请发财</button>
+      <button type="button" data-text="小宝天天开心">小宝天天开心</button>
+    </div>
+
+    <div class="slider-row">
+      <label>字号：<input id="sizeSlider" type="range" min="110" max="240" value="185" /> <span id="sizeVal">185</span>px</label>
+      <label>字距：<input id="gapSlider" type="range" min="0" max="80" value="36" /> <span id="gapVal">36</span>px</label>
+    </div>
+
+    <canvas id="canvas" width="2000" height="1394"></canvas>
+
+    <p class="tip">
+      💡 如果你是直接双击打开本 HTML 文件（<code>file://</code>），部分浏览器会限制直接导出相对路径图片：点击上方「📂 选择底图」选中本仓库里的 <code>assets/princess-rich-blank.jpg</code> 即可无限制下载！下载后覆盖 <code>assets/princess-rich.jpg</code>，Antigravity 主题会自动热加载。
+    </p>
+  </div>
+
+  <script>
+    const MACARON_COLORS = ["#C59AD9", "#EB938A", "#A6C48A", "#8BBCE0", "#EFC264"];
+    const TILTS = [-0.055, 0.04, -0.035, 0.045, -0.04, 0.035];
+    const canvas = document.getElementById("canvas");
+    const ctx = canvas.getContext("2d");
+    const textInput = document.getElementById("textInput");
+    const sizeSlider = document.getElementById("sizeSlider");
+    const gapSlider = document.getElementById("gapSlider");
+    const sizeVal = document.getElementById("sizeVal");
+    const gapVal = document.getElementById("gapVal");
+    const fileInput = document.getElementById("fileInput");
+    const downloadBtn = document.getElementById("downloadBtn");
+
+    let bgImg = new Image();
+    bgImg.crossOrigin = "anonymous";
+    bgImg.onload = () => render();
+    bgImg.src = "../assets/princess-rich-blank.jpg";
+
+    function render() {
+      const w = canvas.width;
+      const h = canvas.height;
+      ctx.clearRect(0, 0, w, h);
+      if (bgImg.complete && bgImg.naturalWidth > 0) {
+        ctx.drawImage(bgImg, 0, 0, w, h);
+      } else {
+        ctx.fillStyle = "#FCF8EC";
+        ctx.fillRect(0, 0, w, h);
+      }
+
+      const chars = Array.from(textInput.value.trim() || "小宝请发财");
+      const fontSize = Number(sizeSlider.value);
+      const gap = Number(gapSlider.value);
+      const maxWidth = w * 0.54;
+      const rawStep = fontSize + gap;
+      const totalRaw = chars.length * fontSize + Math.max(0, chars.length - 1) * gap;
+      const scale = totalRaw > maxWidth ? maxWidth / totalRaw : 1;
+      const effSize = Math.round(fontSize * scale);
+      const effGap = Math.round(gap * scale);
+      const totalWidth = chars.length * effSize + Math.max(0, chars.length - 1) * effGap;
+      const startX = w * 0.505 - totalWidth / 2 + effSize / 2;
+      const centerY = h * 0.455;
+
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.font = `900 ${effSize}px "Yuanti SC", "Hannotate SC", "PingFang SC", "Hiragino Maru Gothic ProN", "Microsoft YaHei", sans-serif`;
+
+      chars.forEach((ch, idx) => {
+        const x = startX + idx * (effSize + effGap);
+        const y = centerY + (idx % 2 === 0 ? -4 : 5);
+        const tilt = TILTS[idx % TILTS.length];
+        const fill = MACARON_COLORS[idx % MACARON_COLORS.length];
+
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(tilt);
+
+        // Soft warm drop shadow
+        ctx.fillStyle = "rgba(92, 58, 46, 0.18)";
+        ctx.fillText(ch, 4, 6);
+
+        // Hand-drawn cocoa outline
+        ctx.lineJoin = "round";
+        ctx.lineCap = "round";
+        ctx.lineWidth = Math.max(8, effSize * 0.085);
+        ctx.strokeStyle = "#6B4539";
+        ctx.strokeText(ch, 0, 0);
+
+        // Pastel macaron fill
+        ctx.fillStyle = fill;
+        ctx.fillText(ch, 0, 0);
+
+        ctx.restore();
+      });
+    }
+
+    textInput.addEventListener("input", render);
+    sizeSlider.addEventListener("input", () => { sizeVal.textContent = sizeSlider.value; render(); });
+    gapSlider.addEventListener("input", () => { gapVal.textContent = gapSlider.value; render(); });
+
+    document.querySelectorAll("[data-text]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        textInput.value = btn.dataset.text;
+        render();
+      });
+    });
+
+    fileInput.addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        const img = new Image();
+        img.onload = () => { bgImg = img; render(); };
+        img.src = ev.target.result;
+      };
+      reader.readAsDataURL(file);
+    });
+
+    downloadBtn.addEventListener("click", () => {
+      try {
+        const link = document.createElement("a");
+        link.download = "princess-rich.jpg";
+        link.href = canvas.toDataURL("image/jpeg", 0.93);
+        link.click();
+      } catch (err) {
+        alert("浏览器安全策略阻止直接导出本地相对路径图片。请先点击「📂 选择底图」选中 assets/princess-rich-blank.jpg 后再下载！");
+      }
+    });
+  </script>
+</body>
+</html>

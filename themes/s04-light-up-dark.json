@@ -1,0 +1,33 @@
+{
+  "id": "s04-light-up-dark",
+  "label": "四代 · 点亮时刻",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1B162B",
+    "foreground": "#F7F2FF",
+    "primary": "#FFD972",
+    "primaryForeground": "#21192E",
+    "codeForeground": "#CBB5FF",
+    "sidebar": "#141021",
+    "card": "#27203DEB",
+    "homeGlow": "#FFD97244",
+    "border": "#C9BCE833",
+    "cardBorder": "#C9BCE845",
+    "link": "#B8C8FF",
+    "success": "#85DBA0",
+    "warning": "#FFD972",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s04-light-up.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/s04-light-up.jpg",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}

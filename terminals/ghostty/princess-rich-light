@@ -1,0 +1,23 @@
+# Princess Rich Light — Ghostty Theme
+background = #FDECF1
+foreground = #432833
+cursor-color = #B84A7A
+cursor-text = #FFFDFC
+selection-background = #F7C9D4
+selection-foreground = #432833
+palette = 0=#432833
+palette = 1=#C43B5C
+palette = 2=#3B7A47
+palette = 3=#A86408
+palette = 4=#3A78B5
+palette = 5=#8A469E
+palette = 6=#2F7382
+palette = 7=#826470
+palette = 8=#735562
+palette = 9=#D94C6E
+palette = 10=#4A8F57
+palette = 11=#B56A10
+palette = 12=#4D8CCB
+palette = 13=#A05AB5
+palette = 14=#3C8899
+palette = 15=#FFF8FA

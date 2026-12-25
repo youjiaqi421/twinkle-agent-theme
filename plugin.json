@@ -1,0 +1,13 @@
+{
+  "name": "twinkle-star-theme",
+  "displayName": "星星人 · Twinkle Star",
+  "description": "可爱的星星人系列全平台主题包（Antigravity / WorkBuddy / Codex / Claude Code / VS Code / ZCode / DeepSeek Harness），内置 15 套（30 个深/浅模式）100% 原创水彩手绘星星人壁纸与一键换肤工具。",
+  "version": "3.2.0",
+  "author": {
+    "name": "由佳奇",
+    "url": "https://github.com/youjiaqi421"
+  },
+  "homepage": "https://github.com/youjiaqi421/twinkle-agent-theme",
+  "repository": "https://github.com/youjiaqi421/twinkle-agent-theme",
+  "logo": "assets/logo.svg"
+}

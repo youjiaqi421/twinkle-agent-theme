@@ -1,0 +1,13 @@
+# Codex Desktop App Import Strings (Settings -> Appearance -> Import)
+
+## 星星人 · 浅色 (Twinkle Star Light)
+codex-theme-v1:{"codeThemeId":"github-light","theme":{"accent":"#C83546","contrast":55,"fonts":{"code":null,"ui":null},"ink":"#3B2118","opaqueWindows":true,"semanticColors":{"diffAdded":"#2B7342","diffRemoved":"#C22739","skill":"#B93855"},"surface":"#FFF1E6"},"variant":"light"}
+
+## 星星人 · 深色 (Twinkle Star Dark)
+codex-theme-v1:{"codeThemeId":"catppuccin","theme":{"accent":"#F5B951","contrast":60,"fonts":{"code":null,"ui":null},"ink":"#FFF0E8","opaqueWindows":true,"semanticColors":{"diffAdded":"#85DBA0","diffRemoved":"#FF8594","skill":"#FFA6B8"},"surface":"#2A1920"},"variant":"dark"}
+
+## 小宝请发财 · 浅色 (Xiaobao Rich Light)
+codex-theme-v1:{"codeThemeId":"github-light","theme":{"accent":"#B84A7A","contrast":55,"fonts":{"code":null,"ui":null},"ink":"#432833","opaqueWindows":true,"semanticColors":{"diffAdded":"#3B7A47","diffRemoved":"#C43B5C","skill":"#8B4AA3"},"surface":"#FDECF1"},"variant":"light"}
+
+## 小宝请发财 · 深色 (Xiaobao Rich Dark)
+codex-theme-v1:{"codeThemeId":"catppuccin","theme":{"accent":"#FBD872","contrast":60,"fonts":{"code":null,"ui":null},"ink":"#FDF0F5","opaqueWindows":true,"semanticColors":{"diffAdded":"#A8DE99","diffRemoved":"#FF8FA8","skill":"#A8D4FF"},"surface":"#261B26"},"variant":"dark"}

@@ -1,0 +1,33 @@
+{
+  "id": "s10-plant-a-wish-dark",
+  "label": "单款 · 种下心愿",
+  "mode": "dark",
+  "seeds": {
+    "background": "#15211D",
+    "foreground": "#EFFAF5",
+    "primary": "#8CE0B8",
+    "primaryForeground": "#13241D",
+    "codeForeground": "#A3E8CE",
+    "sidebar": "#0F1A16",
+    "card": "#1F302AEB",
+    "homeGlow": "#80D6B044",
+    "border": "#B5E0CE33",
+    "cardBorder": "#B5E0CE45",
+    "link": "#94E2C4",
+    "success": "#8FD9A8",
+    "warning": "#FBD872",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s10-plant-a-wish.jpg",
+      "rendering": "auto",
+      "opacity": 0.52
+    },
+    "chat": {
+      "src": "assets/s10-plant-a-wish.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

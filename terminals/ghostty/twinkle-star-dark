@@ -1,0 +1,23 @@
+# Twinkle Star Dark — Ghostty Theme
+background = #2A1920
+foreground = #FFF0E8
+cursor-color = #F5B951
+cursor-text = #261812
+selection-background = #4D323E
+selection-foreground = #FFF0E8
+palette = 0=#211218
+palette = 1=#FF7A8A
+palette = 2=#7ED497
+palette = 3=#F5B951
+palette = 4=#94BFFF
+palette = 5=#FF8FA8
+palette = 6=#88D4D0
+palette = 7=#FCEEE6
+palette = 8=#6E5059
+palette = 9=#FF9EAB
+palette = 10=#8FD9A8
+palette = 11=#FFD082
+palette = 12=#A8CCFF
+palette = 13=#D4A5FF
+palette = 14=#A2E3DF
+palette = 15=#FFF8F4

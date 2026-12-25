@@ -1,0 +1,35 @@
+/* 公主请发财 · Princess Rich — ZCode / Custom CSS Theme Variables */
+:root,
+[data-theme="light"] {
+  --bg-primary: #FDECF1;
+  --bg-sidebar: #F8D6E1;
+  --bg-card: #FFF8FA;
+  --text-primary: #432833;
+  --accent-primary: #B84A7A;
+  --accent-foreground: #FFFDFC;
+  --border-subtle: #D99BB366;
+  --color-link: #8B4AA3;
+  --color-success: #3B7A47;
+  --color-warning: #A86408;
+  --color-error: #C43B5C;
+  /* Optional wallpaper layer (adjust opacity 0.12 - 0.30 as preferred) */
+  --wallpaper-url: url("../assets/princess-rich.jpg");
+  --wallpaper-opacity: 0.22;
+}
+
+.dark,
+[data-theme="dark"] {
+  --bg-primary: #261B26;
+  --bg-sidebar: #1D141E;
+  --bg-card: #332433;
+  --text-primary: #FDF0F5;
+  --accent-primary: #FBD872;
+  --accent-foreground: #291914;
+  --border-subtle: #EBC2DC30;
+  --color-link: #A8D4FF;
+  --color-success: #A8DE99;
+  --color-warning: #FBD872;
+  --color-error: #FF8FA8;
+  --wallpaper-url: url("../assets/princess-rich.jpg");
+  --wallpaper-opacity: 0.14;
+}

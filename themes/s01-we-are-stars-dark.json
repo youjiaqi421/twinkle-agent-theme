@@ -1,0 +1,33 @@
+{
+  "id": "s01-we-are-stars-dark",
+  "label": "一代 · 我们都是星星人",
+  "mode": "dark",
+  "seeds": {
+    "background": "#231A22",
+    "foreground": "#FFF2F5",
+    "primary": "#FBD872",
+    "primaryForeground": "#261812",
+    "codeForeground": "#FFA8C2",
+    "sidebar": "#1A131A",
+    "card": "#322430EB",
+    "homeGlow": "#F4A3BE55",
+    "border": "#F0C7D633",
+    "cardBorder": "#F0C7D645",
+    "link": "#A8D4FF",
+    "success": "#8FD9A8",
+    "warning": "#FBD872",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s01-we-are-stars.jpg",
+      "rendering": "auto",
+      "opacity": 0.52
+    },
+    "chat": {
+      "src": "assets/s01-we-are-stars.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

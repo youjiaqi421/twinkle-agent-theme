@@ -1,0 +1,33 @@
+{
+  "id": "s12-star-farm-light",
+  "label": "相关 · 星星农场",
+  "mode": "light",
+  "seeds": {
+    "background": "#FBF9EE",
+    "foreground": "#362C1B",
+    "primary": "#4A7D3B",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#B55226",
+    "sidebar": "#EFEBD6",
+    "card": "#FFFDF6EB",
+    "homeGlow": "#D4E09E88",
+    "border": "#D1CCA878",
+    "cardBorder": "#DBD6B699",
+    "link": "#3F7334",
+    "success": "#2F7A47",
+    "warning": "#9E5E08",
+    "error": "#C23456"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s12-star-farm.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s12-star-farm.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

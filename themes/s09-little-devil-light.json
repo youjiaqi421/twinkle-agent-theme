@@ -1,0 +1,33 @@
+{
+  "id": "s09-little-devil-light",
+  "label": "单款 · 小恶魔星",
+  "mode": "light",
+  "seeds": {
+    "background": "#F9F1FA",
+    "foreground": "#361D3D",
+    "primary": "#8E3F9E",
+    "primaryForeground": "#FFFDFC",
+    "codeForeground": "#A63D7A",
+    "sidebar": "#EEDCF2",
+    "card": "#FDF9FFEB",
+    "homeGlow": "#D8A3E888",
+    "border": "#D1B0DB78",
+    "cardBorder": "#DABCE399",
+    "link": "#843896",
+    "success": "#2F7A47",
+    "warning": "#9E5E08",
+    "error": "#C23456"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s09-little-devil.jpg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chat": {
+      "src": "assets/s09-little-devil.jpg",
+      "rendering": "auto",
+      "opacity": 0.28
+    }
+  }
+}

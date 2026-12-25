@@ -1,0 +1,33 @@
+{
+  "id": "s07-good-life-dark",
+  "label": "七代 · 好好生活",
+  "mode": "dark",
+  "seeds": {
+    "background": "#18211B",
+    "foreground": "#F2FAF2",
+    "primary": "#A6DF9E",
+    "primaryForeground": "#18241A",
+    "codeForeground": "#B5E8C4",
+    "sidebar": "#121A14",
+    "card": "#223027EB",
+    "homeGlow": "#94D49C44",
+    "border": "#BCE0C033",
+    "cardBorder": "#BCE0C045",
+    "link": "#A8E0B5",
+    "success": "#8FD9A8",
+    "warning": "#FBD872",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s07-good-life.jpg",
+      "rendering": "auto",
+      "opacity": 0.52
+    },
+    "chat": {
+      "src": "assets/s07-good-life.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

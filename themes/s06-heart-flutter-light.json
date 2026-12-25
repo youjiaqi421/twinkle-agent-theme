@@ -1,0 +1,33 @@
+{
+  "id": "s06-heart-flutter-light",
+  "label": "六代 · 怦然星动",
+  "mode": "light",
+  "seeds": {
+    "background": "#FDEEF4",
+    "foreground": "#3F2130",
+    "primary": "#BC3C71",
+    "primaryForeground": "#FFFDFC",
+    "codeForeground": "#9B3D82",
+    "sidebar": "#F8D8E6",
+    "card": "#FFF8FBEB",
+    "homeGlow": "#F5A8C888",
+    "border": "#DFACC278",
+    "cardBorder": "#E5B7CB99",
+    "link": "#B33972",
+    "success": "#2F7A47",
+    "warning": "#9E5C06",
+    "error": "#C22746"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s06-heart-flutter.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s06-heart-flutter.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

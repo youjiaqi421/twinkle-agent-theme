@@ -1,0 +1,33 @@
+{
+  "id": "s08-little-bee-dark",
+  "label": "单款 · 小蜜蜂爱语",
+  "mode": "dark",
+  "seeds": {
+    "background": "#241E14",
+    "foreground": "#FFF8EA",
+    "primary": "#FFD45A",
+    "primaryForeground": "#261D0E",
+    "codeForeground": "#FFE085",
+    "sidebar": "#1C170F",
+    "card": "#332B1DEB",
+    "homeGlow": "#F5CA5B44",
+    "border": "#EBD9A833",
+    "cardBorder": "#EBD9A845",
+    "link": "#FFE082",
+    "success": "#8FD9A8",
+    "warning": "#FFD45A",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s08-little-bee.jpg",
+      "rendering": "auto",
+      "opacity": 0.52
+    },
+    "chat": {
+      "src": "assets/s08-little-bee.jpg",
+      "rendering": "auto",
+      "opacity": 0.24
+    }
+  }
+}

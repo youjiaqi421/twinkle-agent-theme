@@ -1,0 +1,33 @@
+{
+  "id": "s03-123-stars-light",
+  "label": "三代 · 123星星人",
+  "mode": "light",
+  "seeds": {
+    "background": "#FDF9EE",
+    "foreground": "#3B251B",
+    "primary": "#2F73A8",
+    "primaryForeground": "#FFFDF9",
+    "codeForeground": "#B54D5E",
+    "sidebar": "#EBF3FA",
+    "card": "#FFFDF7EB",
+    "homeGlow": "#A8D4F588",
+    "border": "#B8CFE078",
+    "cardBorder": "#C4D8E899",
+    "link": "#2E6DA0",
+    "success": "#2F7A47",
+    "warning": "#9E5E08",
+    "error": "#C23456"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s03-123-stars.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s03-123-stars.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

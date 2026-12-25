@@ -1,0 +1,57 @@
+{
+  "id": "twinkle-star-dark",
+  "label": "星星人 · Twinkle Star",
+  "mode": "dark",
+  "seeds": {
+    "background": "#2A1920",
+    "foreground": "#FFF0E8",
+    "primary": "#F5B951",
+    "primaryForeground": "#261812",
+    "codeForeground": "#FFA3B0",
+    "sidebar": "#211218",
+    "card": "#38222B",
+    "homeGlow": "#F48FA658",
+    "border": "#F5C7CE30",
+    "cardBorder": "#F5C7CE42",
+    "link": "#FFA6B8",
+    "success": "#85DBA0",
+    "warning": "#F8C868",
+    "error": "#FF8594",
+    "sidebarStrong": "#1A0E13",
+    "cardStrong": "#422833",
+    "borderStrong": "#F5C7CE55",
+    "cardBorderStrong": "#F5C7CE68"
+  },
+  "syntax": {
+    "comment": "#B89BA1",
+    "punctuation": "#C9B0B4",
+    "property": "#FFA88C",
+    "deleted": "#FF7A8A",
+    "inserted": "#7ED497",
+    "tag": "#FF8599",
+    "constant": "#F6C15B",
+    "number": "#FFB870",
+    "string": "#8FD9A8",
+    "attrName": "#F5CC7A",
+    "builtin": "#D4A5FF",
+    "operator": "#F0A3B5",
+    "variable": "#FCEEE6",
+    "attrValue": "#88D4D0",
+    "keyword": "#FF8FA8",
+    "function": "#94BFFF",
+    "className": "#F7CA6F",
+    "regex": "#FF9C82"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/star-man.jpg",
+      "rendering": "auto",
+      "opacity": 0.48
+    },
+    "chat": {
+      "src": "assets/star-man.jpg",
+      "rendering": "auto",
+      "opacity": 0.18
+    }
+  }
+}

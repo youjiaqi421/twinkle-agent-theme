@@ -1,0 +1,57 @@
+{
+  "id": "princess-rich-dark",
+  "label": "小宝请发财 · Xiaobao Rich",
+  "mode": "dark",
+  "seeds": {
+    "background": "#241724",
+    "foreground": "#FFF2F7",
+    "primary": "#FBD872",
+    "primaryForeground": "#291914",
+    "codeForeground": "#E8B8FF",
+    "sidebar": "#1B101C",
+    "card": "#352335EB",
+    "homeGlow": "#EB9BC266",
+    "border": "#EBC2DC3B",
+    "cardBorder": "#EBC2DC4D",
+    "link": "#ADD8FF",
+    "success": "#A8E09A",
+    "warning": "#FBD872",
+    "error": "#FF8FA8",
+    "sidebarStrong": "#140B15",
+    "cardStrong": "#3F2A3F",
+    "borderStrong": "#EBC2DC60",
+    "cardBorderStrong": "#EBC2DC72"
+  },
+  "syntax": {
+    "comment": "#B89EB3",
+    "punctuation": "#D1BACE",
+    "property": "#FFB2C6",
+    "deleted": "#FF8FA8",
+    "inserted": "#A8E09A",
+    "tag": "#FFA0BC",
+    "constant": "#FBD872",
+    "number": "#FFD285",
+    "string": "#A8E09A",
+    "attrName": "#FBE08C",
+    "builtin": "#E8B8FF",
+    "operator": "#F2A8CC",
+    "variable": "#FFF2F7",
+    "attrValue": "#94DCE0",
+    "keyword": "#E8B8FF",
+    "function": "#ADD8FF",
+    "className": "#FBD872",
+    "regex": "#FFA6B8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/princess-rich.jpg",
+      "rendering": "auto",
+      "opacity": 0.62
+    },
+    "chat": {
+      "src": "assets/princess-rich.jpg",
+      "rendering": "auto",
+      "opacity": 0.32
+    }
+  }
+}

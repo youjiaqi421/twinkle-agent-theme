@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Soft strawberry aura behind star -->
+  <circle cx="64" cy="68" r="42" fill="#F9B8C6" opacity="0.45"/>
+  <!-- Cute rounded golden star body -->
+  <path d="M64 16 C68 16 74 37 79 42 C84 46 106 47 108 52 C110 57 93 70 91 76 C89 82 95 103 90 107 C85 110 69 98 64 98 C59 98 43 110 38 107 C33 103 39 82 37 76 C35 70 18 57 20 52 C22 47 44 46 49 42 C54 37 60 16 64 16 Z"
+        fill="#FFD466" stroke="#4A2B20" stroke-width="4.5" stroke-linejoin="round"/>
+  <!-- Inner warm cream highlight -->
+  <ellipse cx="64" cy="65" rx="22" ry="20" fill="#FFE8A3" opacity="0.65"/>
+  <!-- Rosy cheeks -->
+  <ellipse cx="47" cy="70" rx="6.5" ry="4.5" fill="#F27970" opacity="0.72"/>
+  <ellipse cx="81" cy="70" rx="6.5" ry="4.5" fill="#F27970" opacity="0.72"/>
+  <!-- Cute eyes -->
+  <ellipse cx="53" cy="61" rx="4.2" ry="5.5" fill="#4A2B20"/>
+  <ellipse cx="75" cy="61" rx="4.2" ry="5.5" fill="#4A2B20"/>
+  <circle cx="54.4" cy="59.2" r="1.7" fill="#FFFDF8"/>
+  <circle cx="76.4" cy="59.2" r="1.7" fill="#FFFDF8"/>
+  <!-- Happy little smile -->
+  <path d="M59.5 69.5 Q64 74.5 68.5 69.5" fill="none" stroke="#4A2B20" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Little berry red ribbon bow / cherry accent at top -->
+  <circle cx="64" cy="18" r="5.5" fill="#D93848" stroke="#4A2B20" stroke-width="3"/>
+  <!-- Tiny sparkles -->
+  <path d="M24 28 L26 22 L28 28 L34 30 L28 32 L26 38 L24 32 L18 30 Z" fill="#FFE07D" stroke="#4A2B20" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M102 25 L103.5 21 L105 25 L109 26.5 L105 28 L103.5 32 L102 28 L98 26.5 Z" fill="#F794A4" stroke="#4A2B20" stroke-width="1.6" stroke-linejoin="round"/>
+</svg>

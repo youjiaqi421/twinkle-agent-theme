@@ -1,0 +1,33 @@
+{
+  "id": "s13-star-post-office-light",
+  "label": "相关 · 星星邮局",
+  "mode": "light",
+  "seeds": {
+    "background": "#F3F8FD",
+    "foreground": "#243145",
+    "primary": "#2E6EA8",
+    "primaryForeground": "#FFFDFC",
+    "codeForeground": "#B54054",
+    "sidebar": "#E2EFFA",
+    "card": "#FAFDFEEB",
+    "homeGlow": "#A3CFF588",
+    "border": "#B8D2E878",
+    "cardBorder": "#C5DBEE99",
+    "link": "#29649E",
+    "success": "#2F7A47",
+    "warning": "#9E5E08",
+    "error": "#C23456"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s13-star-post-office.jpg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/s13-star-post-office.jpg",
+      "rendering": "auto",
+      "opacity": 0.44
+    }
+  }
+}

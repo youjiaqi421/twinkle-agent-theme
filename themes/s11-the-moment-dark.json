@@ -1,0 +1,33 @@
+{
+  "id": "s11-the-moment-dark",
+  "label": "单款 · The Moment",
+  "mode": "dark",
+  "seeds": {
+    "background": "#151F36",
+    "foreground": "#F2F6FF",
+    "primary": "#FFD875",
+    "primaryForeground": "#1A2233",
+    "codeForeground": "#A3CCFF",
+    "sidebar": "#0F1729",
+    "card": "#202E4DEB",
+    "homeGlow": "#FFD87544",
+    "border": "#B5CCF033",
+    "cardBorder": "#B5CCF045",
+    "link": "#9EC8FF",
+    "success": "#8FD9A8",
+    "warning": "#FFD875",
+    "error": "#FF8FA8"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/s11-the-moment.jpg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/s11-the-moment.jpg",
+      "rendering": "auto",
+      "opacity": 0.42
+    }
+  }
+}

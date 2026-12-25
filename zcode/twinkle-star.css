@@ -1,0 +1,35 @@
+/* 星星人 · Twinkle Star — ZCode / Custom CSS Theme Variables */
+:root,
+[data-theme="light"] {
+  --bg-primary: #FFF1E6;
+  --bg-sidebar: #FCDCE2;
+  --bg-card: #FFF7F0;
+  --text-primary: #3B2118;
+  --accent-primary: #C83546;
+  --accent-foreground: #FFFBF5;
+  --border-subtle: #D9938B66;
+  --color-link: #B93855;
+  --color-success: #2B7342;
+  --color-warning: #965406;
+  --color-error: #C22739;
+  /* Optional wallpaper layer (adjust opacity 0.12 - 0.30 as preferred) */
+  --wallpaper-url: url("../assets/star-man.jpg");
+  --wallpaper-opacity: 0.22;
+}
+
+.dark,
+[data-theme="dark"] {
+  --bg-primary: #2A1920;
+  --bg-sidebar: #211218;
+  --bg-card: #38222B;
+  --text-primary: #FFF0E8;
+  --accent-primary: #F5B951;
+  --accent-foreground: #261812;
+  --border-subtle: #F5C7CE30;
+  --color-link: #FFA6B8;
+  --color-success: #85DBA0;
+  --color-warning: #F8C868;
+  --color-error: #FF8594;
+  --wallpaper-url: url("../assets/star-man.jpg");
+  --wallpaper-opacity: 0.14;
+}
